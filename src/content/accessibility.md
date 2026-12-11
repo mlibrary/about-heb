@@ -48,13 +48,13 @@ Beginning in August 2025, accessibility is built into our workflow with the goal
        <tr>
             <th scope="row">Reformat high usage titles to accessible EPUB</th>
             <td>Prioritizes remediation and reformatting of high-use PDF content to accessible EPUB, including working with publishers to procure EPUB files that may be available.</td>
-            <td>Q2 2026</td>
+            <td>Q4 2026</td>
             <td>In progress</td>
         </tr>
         <tr>
             <th scope="row">Create title-level accessibility conformance tracker for all HEB titles</th>
             <td>A publicly available spreadsheet with title-level accessibility and format information organized by product year.</td>
-            <td>Q2/Q3 2026</td>
+            <td>Q4 2026</td>
             <td>In progress</td>
         </tr>
 
