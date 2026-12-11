@@ -43,8 +43,7 @@ Beginning in August 2025, accessibility is built into our workflow with the goal
             <th scope="col">Status</th>
         </tr>
     </thead>
-    <tbody>
-       
+    <tbody> 
        <tr>
             <th scope="row">Reformat high usage titles to accessible EPUB</th>
             <td>Prioritizes remediation and reformatting of high-use PDF content to accessible EPUB, including working with publishers to procure EPUB files that may be available.</td>
@@ -57,7 +56,6 @@ Beginning in August 2025, accessibility is built into our workflow with the goal
             <td>Q4 2026</td>
             <td>In progress</td>
         </tr>
-
 <tr>
             <th scope="row">Develop remediation workflow and remediate Round 22 titles</th>
             <td>Workflow established to ensure future titles added to collection meet accessibility conformance requirements. Using upcoming batch of nearly 80 titles as a use case for developing workflow.</td>
