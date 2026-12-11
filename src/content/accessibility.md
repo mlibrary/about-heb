@@ -32,6 +32,8 @@ Beginning in August 2025, accessibility is built into our workflow with the goal
 * Provide evidence of a plan to remediate books that do not meet accessibility requirements.
 
 <br />
+
+
 <table class="table table-bordered">
     <thead class="thead-light">
         <tr>
